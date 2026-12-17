@@ -45,9 +45,6 @@ To develop a secure file-sharing application that protects confidential files an
    ```
 4. Open `http://127.0.0.1:5000` in your browser
 
-## 📸 Screenshots
-_Add screenshots of the login page, upload page and file list here_
-
 ## 🚀 Future Improvements
 - Store user and file data in a MySQL database
 - Add file sharing links with expiry time
